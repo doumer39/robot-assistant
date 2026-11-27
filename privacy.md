@@ -3,7 +3,7 @@
 Robot assistant est un projet personnel, utilisé uniquement par son créateur sur son propre robot.
 
 ## Données Google utilisées
-- Gmail (lecture seule) : l'expéditeur et l'objet des mails non lus, ainsi que leur nombre. Le contenu des mails n'est jamais lu.
+- Gmail (lecture seule) : l'expéditeur et l'objet des mails non lus, ainsi que leur nombre.Le début du contenu d'un mail n'est lu qu'à voix haute, à la demande explicite de son propriétaire, et n'est jamais transmis à un service extérieur.
 - Google Agenda : lecture des rendez-vous, et ajout ou suppression des rendez-vous créés par le robot lui-même.
 
 ## Utilisation
